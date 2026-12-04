@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vela Drift — a space exploration game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <section id="resources" class="panel">
+    <div class="panel-title">VELA DRIFT</div>
+    <div class="row"><span>FUEL</span><div class="bar"><i id="fuelBar"></i></div><b id="fuelNum">100</b></div>
+    <div class="row"><span>HULL</span><div class="bar"><i id="hullBar"></i></div><b id="hullNum">100</b></div>
+    <div class="row split"><span>SAMPLES <b id="samplesNum">0</b></span><span>CHART <b id="chartNum">0/5</b></span><span>SOLS <b id="solNum">12.0</b></span></div>
+  </section>
+
+  <section id="objectivePanel" class="panel">
+    <div class="panel-title">OBJECTIVE</div>
+    <p id="objective">Chart 5 discoveries, then dock at Vela Station.</p>
+  </section>
+
+  <section id="logPanel" class="panel">
+    <div class="panel-title">MISSION LOG</div>
+    <div id="log"></div>
+  </section>
+
+  <section id="controls" class="panel">
+    <span>WASD thrust</span><span>Shift boost</span><span>Space scan</span><span>E survey / dock</span><span>Click: waypoint</span>
+  </section>
+
+  <div id="actions">
+    <button id="scanBtn" type="button">SCAN</button>
+    <button id="actBtn" type="button">Survey</button>
+  </div>
+
+  <section id="titleOverlay" class="overlay show">
+    <div class="title-card">
+      <div class="kicker">DEEP SURVEY // SECTOR VELA</div>
+      <h1>VELA DRIFT</h1>
+      <p class="brief">Chart five discoveries among the planets of the Vela Drift and bring the chart home to Vela Station. Fuel is your route. Every survey changes the next decision.</p>
+      <button id="launchBtn" type="button">LAUNCH SURVEY</button>
+      <p class="hint">WASD thrust · Shift boost · Space scan · E survey / dock · Click sets a waypoint</p>
+    </div>
+  </section>
+
+  <section id="endOverlay" class="overlay">
+    <div class="title-card">
+      <h1 id="endTitle">CHART COMPLETE</h1>
+      <p id="endText" class="brief"></p>
+      <p id="endStats" class="hint"></p>
+      <button id="restartBtn" type="button">FLY AGAIN</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
